@@ -17,8 +17,8 @@ Updated 02/09/2016
 
 Updated 05/09/2016
 
-1. Tier X LevelFiles class - add a case in file() and create a method
-2. LevelFiles class - update maxLevel variable
+1. LevelFiles class - update maxLevel variable
+2. Tier X LevelFiles class - add a case in file() and create a method
 3. Memory class - starsAchieved() update tier max level
 4. Assets/data/text_files/LevelTarget.txt update (on desktop it's in Desktop Assets folder)
 5. Tier X CheckWin class - add a case in checklevel() and create a method
