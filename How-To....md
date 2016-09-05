@@ -1,0 +1,13 @@
+# How To Create a New Shape
+
+Updated 02/09/2016
+
+1. Download transparent image and save in android/assets/data/shapes/other/example.png
+2. Add the shape as a Texture in AssetLoader.java and dispose of it at the bottom of the class
+3. Create a new java class for your shape in com.xaoilin.GameObjects and edit the vertices appropriately
+4. Go to LevelFiles.java and add a comment for your new shape under //TYPE
+5. Go to Shapes.java and add an ArrayList for your new shape + initialise
+6. In Shapes.java for the readLevel() method add your shape to the Shortcut() method
+7. Edit the Shortcut() method to include an argument for your shape and a case too
+8. Add your shape to the reset method in Shape.java
+9. Go to Helper.java and create a method for drawing your shape there including drawing the Texture
