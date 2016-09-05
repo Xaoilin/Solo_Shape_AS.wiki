@@ -11,3 +11,4 @@ Updated 02/09/2016
 7. Edit the Shortcut() method to include an argument for your shape and a case too
 8. Add your shape to the reset method in Shape.java
 9. Go to Helper.java and create a method for drawing your shape there including drawing the Texture
+10. Go to Continue Class and add the shapes method to flashRed() and resetShape();
